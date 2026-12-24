@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lily Lee | RCIC-IRB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f7f1e8;
+    --ink: #2c2420;
+    --cinnabar: #b33a2b;
+    --muted: #8a7b6b;
+    --card: #fffdf8;
+    --border: #e5dccf;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Noto Sans SC', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+  .card {
+    background: var(--card);
+    max-width: 420px;
+    width: 100%;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    padding: 3rem 2rem 2.5rem;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(44,36,32,0.06);
+  }
+  .monogram {
+    width: 72px; height: 72px;
+    border-radius: 50%;
+    border: 2px solid var(--cinnabar);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.25rem;
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 700; font-size: 1.6rem;
+    color: var(--cinnabar);
+    letter-spacing: 0.05em;
+  }
+  h1 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 1.55rem; font-weight: 600;
+    letter-spacing: 0.08em;
+  }
+  .title {
+    font-size: 0.82rem; color: var(--muted);
+    margin-top: 0.4rem; letter-spacing: 0.12em;
+  }
+  .badge {
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 0.72rem;
+    color: var(--cinnabar);
+    border: 1px solid var(--cinnabar);
+    border-radius: 999px;
+    padding: 0.25rem 0.9rem;
+    letter-spacing: 0.06em;
+  }
+  .bio {
+    margin-top: 1.5rem;
+    font-size: 0.88rem; line-height: 1.8;
+    color: var(--ink); font-weight: 300;
+  }
+  .links { margin-top: 2rem; display: flex; flex-direction: column; gap: 0.75rem; }
+  .links a {
+    display: block; text-decoration: none;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    font-size: 0.9rem; color: var(--ink);
+    transition: all 0.2s;
+  }
+  .links a:hover { border-color: var(--cinnabar); color: var(--cinnabar); }
+  .links a span { display: block; font-size: 0.7rem; color: var(--muted); margin-top: 0.15rem; }
+  .footer {
+    margin-top: 2rem; font-size: 0.65rem;
+    color: var(--muted); letter-spacing: 0.1em;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="monogram">LL</div>
+    <h1>Lily Lee</h1>
+    <p class="title">勘证顾问师 · 招聘专员</p>
+    <span class="badge">RCIC-IRB R422567</span>
+    <p class="bio">
+      Asia-Pacific Immigration and Investment Consulting Inc.（APIVISA）的创始人与主管。专注助力华语语言客户走好加拿大移民路径：省名项目、快速移民、工作许可与留学许可。多年来从业于多伦多区，以合规为底，以结果为心。
+    </p>
+    <div class="links">
+      <a href="https://www.xiaohongshu.com/user/profile/5e141963000000000100158e" target="_blank">小红书<span>周更新的加拿大移民主题内容</span></a>
+      <a href="mailto:info@apivisa.com">邮箱联系<span>info@apivisa.com</span></a>
+      <a href="https://www.apivisa.com" target="_blank">公司网站<span>APIVISA · Asia-Pacific Immigration</span></a>
+    </div>
+    <p class="footer">TORONTO · ONTARIO · CANADA</p>
+  </div>
+</body>
+</html>
